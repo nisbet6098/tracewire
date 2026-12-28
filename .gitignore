@@ -1,0 +1,28 @@
+# Build output (build.ps1)
+build/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Tracewire's own data. It normally lives in %APPDATA%\Tracewire, never in this folder. These lines are a safety
+# net, because settings.json holds the abuse.ch key and the databases describe your network.
+settings.json
+devices.json
+speedtests.json
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+crash.log
+crash.old.log
+/threatfeeds/
+/sounds/
+
+# Editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
